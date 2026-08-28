@@ -2,21 +2,21 @@
 
 ### 💻 Full-Stack Developer | Java | Spring Boot | React | AI
 
-Computer Science graduate with hands-on experience building full-stack applications using
-Java, Spring Boot, React, PostgreSQL, and MySQL.
+Computer Science graduate with hands-on experience building full-stack applications
+using Java, Spring Boot, React, PostgreSQL, and MySQL.
 
-I enjoy building secure, scalable applications and integrating AI-powered features into
-real-world projects.
+I enjoy building secure, scalable applications and integrating AI-powered features
+into real-world projects.
 
 ---
 
-## 🌐 Portfolio
+## 🌐 My Portfolio
 
 🚀 **[Visit My Portfolio](https://portfolio-r0uq.onrender.com)**
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 ### 💻 Programming Languages
 
@@ -46,20 +46,22 @@ real-world projects.
 
 ### 🤖 AI & Computer Vision
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
 - Groq API
 - Google Gemini API
 - YOLOv8
 - OpenCV
 - EasyOCR
 
-### 🔧 Tools
+### 🔧 Tools & Deployment
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+- Maven
+- Vercel
+- Render
+- Neon
 
 ---
 
@@ -67,28 +69,34 @@ real-world projects.
 
 ## 🤖 PrepAI — AI-Powered Coding Interview Platform
 
-A full-stack AI-powered interview preparation platform built with React,
+A full-stack AI-powered interview preparation platform built using React,
 Spring Boot, and PostgreSQL.
 
-### Features
+### ✨ Features
 
-- 🎯 Topic and difficulty-based coding practice
+- 🎯 Topic and difficulty-based practice
 - 📊 Attempt history
 - 🏆 Competitive leaderboard
-- 🔐 JWT authentication
+- 🔐 JWT-based authentication
 - 🛡️ Spring Security
 - 👥 Role-based authorization
-- 📧 Email OTP verification
+- 🔑 BCrypt password hashing
+- 📧 Email OTP account verification
 - 🤖 AI-powered mock interviews using Groq API
 - 👨‍💼 Admin panel
-- 📝 Question CRUD management
+- 📝 Full CRUD question management
 - 📥 Bulk CSV question import
-- 📚 3,600 questions across 12 technical topics
+- 📚 3,600 questions
+- 📖 12 technical topics
+- 🎚️ 3 difficulty levels
 
-**Tech Stack:** Java, Spring Boot, React, PostgreSQL, Spring Security, JWT, Groq API
+### 🛠️ Tech Stack
 
-🌐 **Live Demo:** Coming soon  
-💻 **Source Code:** Coming soon
+`Java` `Spring Boot` `React` `PostgreSQL` `Spring Security` `JWT` `Groq API`
+
+### 🌐 Live Project
+
+👉 **[🚀 View PrepAI Live](https://ai-job-interview-platform-lilac.vercel.app/login)**
 
 ---
 
@@ -96,7 +104,7 @@ Spring Boot, and PostgreSQL.
 
 A full-stack gym management platform with AI-powered fitness assistance.
 
-### Features
+### ✨ Features
 
 - 👤 Member management
 - 🏋️ Trainer management
@@ -105,16 +113,20 @@ A full-stack gym management platform with AI-powered fitness assistance.
 - 🥗 Workout and diet plans
 - 🔐 JWT authentication
 - 🛡️ Role-based authorization
+- 🔒 BCrypt password hashing
 - 🤖 AI-generated diet and workout plans
 - 💬 AI fitness chatbot
 - 📧 Email OTP verification
 - 📱 QR-code attendance tracking
 
-**Tech Stack:** Java, Spring Boot, Spring Data JPA, Hibernate, React, MySQL,
-Google Gemini API, Spring Security
+### 🛠️ Tech Stack
 
-🌐 **Live Demo:** Coming soon  
-💻 **Source Code:** Coming soon
+`Java` `Spring Boot` `Spring Data JPA` `Hibernate` `React` `MySQL`
+`Google Gemini API` `Spring Security`
+
+### 🌐 Live Project
+
+👉 **[🚀 View Gym Management System](https://gym-management-frontend-apeh.onrender.com/)**
 
 ---
 
@@ -122,20 +134,23 @@ Google Gemini API, Spring Security
 
 A real-time adaptive traffic management system with emergency vehicle detection.
 
-### Features
+### ✨ Features
 
 - 🚗 Multi-class vehicle detection
 - 📹 Real-time object tracking
 - 🚦 Adaptive traffic signal control
 - 📊 Lane-wise traffic density analysis
+- 📏 Distance-based signal optimization
 - 🚑 Emergency vehicle priority
-- 🔢 Automatic Number Plate Recognition
-- 📸 Violation evidence recording
+- 🔢 Automatic Number Plate Recognition (ANPR)
+- 📸 Violation recording
+- 🖼️ Evidence image storage
 
-**Tech Stack:** Python, YOLOv8, OpenCV, EasyOCR
+### 🛠️ Tech Stack
 
-🌐 **Live Demo:** Not deployed  
-💻 **Source Code:** Add repository link
+`Python` `YOLOv8` `OpenCV` `EasyOCR`
+
+> 👥 Group Project
 
 ---
 
@@ -143,19 +158,23 @@ A real-time adaptive traffic management system with emergency vehicle detection.
 
 A web-based examination management system for handling university examination activities.
 
-### Features
+### ✨ Features
 
 - 🎫 Hall ticket management
 - 🪑 Seating arrangements
 - 📅 Examination schedules
 - ✅ Attendance management
 - ⚠️ Issue reporting
-- 👥 Student, invigilator, and administrator roles
+- 👨‍🎓 Student access
+- 👨‍🏫 Invigilator access
+- 👨‍💼 Administrator access
+- 🗄️ Relational database management
 
-**Tech Stack:** HTML, CSS, JavaScript, PHP, MySQL
+### 🛠️ Tech Stack
 
-🌐 **Live Demo:** Not deployed  
-💻 **Source Code:** Add repository link
+`HTML` `CSS` `JavaScript` `PHP` `MySQL`
+
+> 👥 Group Project
 
 ---
 
@@ -165,7 +184,7 @@ A web-based examination management system for handling university examination ac
 
 **Bachelor of Technology in Computer Science and Engineering**
 
-2022 – 2026
+📅 2022 – 2026
 
 ---
 
@@ -173,17 +192,19 @@ A web-based examination management system for handling university examination ac
 
 🏆 **NPTEL Elite Certificate**
 
-**The Joy of Computing Using Python — IIT Madras**
+### The Joy of Computing Using Python
 
-July – October 2025
+**IIT Madras**
+
+📅 July – October 2025
 
 ---
 
-# 📚 Core Knowledge
+# 🧠 Core Knowledge
 
 - Object-Oriented Programming
 - Data Structures & Algorithms
-- DBMS
+- Database Management Systems
 - REST Architecture
 - RESTful APIs
 - JWT Authentication
@@ -194,19 +215,14 @@ July – October 2025
 
 ---
 
-# 📫 Connect With Me
+# 📊 What I Work With
 
-🌐 **Portfolio:**  
-[portfolio-r0uq.onrender.com](https://portfolio-r0uq.onrender.com)
-
-💻 **GitHub:**  
-[github.com/faseehhassant2003-commits](https://github.com/faseehhassant2003-commits)
-
-📧 **Email:**  
-faseehhassant2003@gmail.com
-
----
-
-## ⭐ Thanks for visiting!
-
-Feel free to explore my repositories and projects.
+```text
+Frontend        → React, JavaScript, HTML, CSS
+Backend         → Java, Spring Boot, REST APIs
+Security        → Spring Security, JWT, BCrypt
+Databases       → PostgreSQL, MySQL
+AI              → Groq API, Google Gemini
+Computer Vision → YOLOv8, OpenCV, EasyOCR
+Tools           → Git, GitHub, Maven, VS Code
+Deployment      → Vercel, Render, Neon
