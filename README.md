@@ -96,7 +96,7 @@ Spring Boot, and PostgreSQL.
 
 ### 🌐 Live Project
 
-👉 **[🚀 View PrepAI Live](https://ai-job-interview-platform-lilac.vercel.app/login)**
+👉 **[🚀 View PrepAI Live](https://prep-ai-frontend-5h31.onrender.com)**
 
 ---
 
